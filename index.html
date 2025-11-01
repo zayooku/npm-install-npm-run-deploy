@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goku vs Vegeta - The Ultimate Rivalry</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">GOKU vs VEGETA</h1>
+        <p class="subtitle">The Ultimate Saiyan Rivalry</p>
+        
+        <div class="battle-arena">
+            <div class="character-card goku-card">
+                <div class="character-header">
+                    <h2>GOKU</h2>
+                    <div class="power-level">Power Level: <span id="goku-power">9000+</span></div>
+                </div>
+                <div class="character-body">
+                    <div class="character-icon">🥋</div>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-label">Strength:</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Speed:</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 98%"></div>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Intelligence:</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Spirit:</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill" style="width: 100%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="traits">
+                        <h3>Key Traits:</h3>
+                        <ul>
+                            <li>Pure-hearted warrior</li>
+                            <li>Loves to fight strong opponents</li>
+                            <li>Ultra Instinct master</li>
+                            <li>Raised on Earth</li>
+                            <li>Always hungry</li>
+                        </ul>
+                    </div>
+                    <div class="signature-move">
+                        <strong>Signature Move:</strong> Kamehameha
+                    </div>
+                </div>
+            </div>
+
+            <div class="vs-divider">
+                <div class="vs-circle">VS</div>
+                <div class="lightning"></div>
+            </div>
+
+            <div class="character-card vegeta-card">
+                <div class="character-header">
+                    <h2>VEGETA</h2>
+                    <div class="power-level">Power Level: <span id="vegeta-power">OVER 9000!</span></div>
+                </div>
+                <div class="character-body">
+                    <div class="character-icon">👑</div>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-label">Strength:</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill vegeta-fill" style="width: 94%"></div>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Speed:</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill vegeta-fill" style="width: 96%"></div>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Intelligence:</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill vegeta-fill" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Pride:</span>
+                            <div class="stat-bar">
+                                <div class="stat-fill vegeta-fill" style="width: 100%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="traits">
+                        <h3>Key Traits:</h3>
+                        <ul>
+                            <li>Prince of all Saiyans</li>
+                            <li>Intense pride & determination</li>
+                            <li>Ultra Ego transformation</li>
+                            <li>Strategic fighter</li>
+                            <li>Family man (secretly)</li>
+                        </ul>
+                    </div>
+                    <div class="signature-move">
+                        <strong>Signature Move:</strong> Final Flash
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="verdict">
+            <h2>The Verdict</h2>
+            <p>Both warriors are legendary Saiyans who constantly push each other to new heights. While Goku often achieves transformations first, Vegeta's pride and determination keep him as a worthy rival.</p>
+            <div class="button-group">
+                <button class="vote-btn goku-btn" onclick="vote('goku')">Team Goku</button>
+                <button class="vote-btn vegeta-btn" onclick="vote('vegeta')">Team Vegeta</button>
+            </div>
+            <div class="vote-results">
+                <div class="vote-bar-container">
+                    <div class="vote-bar goku-votes" id="goku-votes" style="width: 50%">
+                        <span id="goku-percent">50%</span>
+                    </div>
+                    <div class="vote-bar vegeta-votes" id="vegeta-votes" style="width: 50%">
+                        <span id="vegeta-percent">50%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
